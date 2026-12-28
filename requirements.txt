@@ -1,0 +1,14 @@
+apify-client
+python-dotenv
+pandas
+transformers
+torch
+ultralytics
+faster-whisper
+av
+onnxruntime
+yt-dlp
+matplotlib
+Pillow
+numpy
+requests
