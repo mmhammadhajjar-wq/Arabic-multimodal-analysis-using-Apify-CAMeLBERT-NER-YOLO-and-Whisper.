@@ -1,0 +1,64 @@
+﻿type,entity,count
+COMPETITION,دوري الابطال,6
+COMPETITION,الدوري الاسباني,5
+COMPETITION,الدوري الانجليزي,4
+COMPETITION,كاس العالم,2
+COMPETITION,اللي,1
+COMPETITION,غا,1
+COMPETITION,دوري الاسباني,1
+COMPETITION,الدوري الريال,1
+COMPETITION,دور الابطال,1
+COMPETITION,دوري ابطال اوربا,1
+DATE,20,2
+DATE,2017,2
+DATE,25,1
+DATE,بس,1
+DATE,نة,1
+DATE,2019,1
+DATE,عام 2019,1
+DATE,2018,1
+DATE,26 \ 12 \ 12,1
+DATE,يوم السبت,1
+DISEASE,دو,1
+DISEASE,شين duchenne,1
+EVENT,بالع,1
+EVENT,يد الوطني السوري,1
+LOCATION,غزة,4
+LOCATION,ملعب الامارات,3
+LOCATION,فلسطين,3
+LOCATION,بر,3
+LOCATION,شل,3
+LOCATION,ونه,3
+LOCATION,العراق,2
+LOCATION,فرنسا,2
+LOCATION,لغز,2
+LOCATION,اسبانيا,2
+ORGANIZATION,ريال مدريد,33
+ORGANIZATION,برشلونة,24
+ORGANIZATION,الريال,22
+ORGANIZATION,ارسنال,21
+ORGANIZATION,فرنسا,13
+ORGANIZATION,مدريد,13
+ORGANIZATION,ليفربول,11
+ORGANIZATION,شل,10
+ORGANIZATION,ونه,8
+ORGANIZATION,وبر,7
+PERSON,محمد عدنان,61
+PERSON,محمد,48
+PERSON,ايوب بوعدي,30
+PERSON,دي,24
+PERSON,راف,22
+PERSON,ا,22
+PERSON,بوع,20
+PERSON,بي,19
+PERSON,ي,18
+PERSON,تو,18
+PRODUCT,اليوتيوب,5
+PRODUCT,لعبة,1
+PRODUCT,ان,1
+PRODUCT,ريكي,1
+PRODUCT,لعبة مافيا جزء,1
+PRODUCT,bein,1
+PRODUCT,جيب ايفون,1
+PRODUCT,لبرنامج تحدي المعلومات,1
+PRODUCT,كريم اديمي,1

@@ -1,0 +1,128 @@
+{
+  "vision": {
+    "timestamp_utc": "2026-12-23T16:28:07+00:00",
+    "python": "3.11.9",
+    "models": {
+      "detector": {
+        "model": "yolo11n.pt",
+        "classes": 80
+      }
+    },
+    "packages": {
+      "apify-client": "3.6.1",
+      "av": "18.1.1",
+      "faster-whisper": "1.2.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "Pillow": "13.0.0",
+      "python-dotenv": "1.2.4",
+      "requests": "2.34.2",
+      "torch": "2.16.0",
+      "transformers": "5.27.1",
+      "ultralytics": "8.4.254",
+      "yt-dlp": "2026.12.12"
+    }
+  },
+  "text": {
+    "timestamp_utc": "2026-12-23T16:29:07+00:00",
+    "python": "3.11.9",
+    "models": {
+      "sentiment": {
+        "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment",
+        "revision": "6ef16021f303c8a2bac02fd5af16601593e665d2",
+        "task": "text-classification"
+      },
+      "ner": {
+        "model": "onnx-community/arabic-ner-ONNX",
+        "base_model": "hatmimoha/arabic-ner",
+        "file": "onnx/model_quantized.onnx",
+        "entity_types": [
+          "COMPETITION",
+          "DATE",
+          "DISEASE",
+          "EVENT",
+          "LOCATION",
+          "ORGANIZATION",
+          "PERSON",
+          "PRICE",
+          "PRODUCT"
+        ]
+      }
+    },
+    "packages": {
+      "apify-client": "3.6.1",
+      "av": "18.1.1",
+      "faster-whisper": "1.2.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "Pillow": "13.0.0",
+      "python-dotenv": "1.2.4",
+      "requests": "2.34.2",
+      "torch": "2.16.0",
+      "transformers": "5.27.1",
+      "ultralytics": "8.4.254",
+      "yt-dlp": "2026.12.12"
+    }
+  },
+  "speech": {
+    "timestamp_utc": "2026-12-23T16:21:43+00:00",
+    "python": "3.11.9",
+    "models": {
+      "whisper": {
+        "model": "base",
+        "repository": "Systran/faster-whisper-base",
+        "local_path": "models/faster-whisper-base",
+        "language_mode": "forced:ar",
+        "device": "cpu",
+        "compute_type": "int8"
+      }
+    },
+    "packages": {
+      "apify-client": "3.6.1",
+      "av": "18.1.1",
+      "faster-whisper": "1.2.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "Pillow": "13.0.0",
+      "python-dotenv": "1.2.4",
+      "requests": "2.34.2",
+      "torch": "2.16.0",
+      "transformers": "5.27.1",
+      "ultralytics": "8.4.254",
+      "yt-dlp": "2026.12.12"
+    }
+  },
+  "scraping": {
+    "timestamp_utc": "2026-12-23T15:32:25+00:00",
+    "python": "3.11.9",
+    "models": {
+      "comments_actor": {
+        "actor": "streamers/youtube-comments-scraper",
+        "max_comments": 1000
+      },
+      "media": {
+        "tool": "yt-dlp + PyAV",
+        "frame_interval_s": 6.0,
+        "audio_segment_s": 60.0
+      }
+    },
+    "packages": {
+      "apify-client": "3.6.1",
+      "av": "18.1.1",
+      "faster-whisper": "1.2.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "Pillow": "13.0.0",
+      "python-dotenv": "1.2.4",
+      "requests": "2.34.2",
+      "torch": "2.16.0",
+      "transformers": "5.27.1",
+      "ultralytics": "8.4.254",
+      "yt-dlp": "2026.12.12"
+    }
+  }
+}

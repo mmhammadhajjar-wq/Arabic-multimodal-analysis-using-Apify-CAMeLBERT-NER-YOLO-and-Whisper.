@@ -1,0 +1,6 @@
+track_id,duration_s,detected_language,model_size,processing_time_s
+001,60.0,ar,base,49.05
+002,60.0,ar,base,83.02
+003,60.0,ar,base,82.26
+004,60.0,ar,base,84.34
+005,59.98,ar,base,80.05
