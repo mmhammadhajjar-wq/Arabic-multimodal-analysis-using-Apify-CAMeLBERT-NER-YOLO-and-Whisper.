@@ -1,0 +1,1 @@
+# Arabic-multimodal-analysis-using-Apify-CAMeLBERT-NER-YOLO-and-Whisper.
